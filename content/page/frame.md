@@ -2,7 +2,7 @@
 title: "Frame"
 url: "/frame/"
 layout: "frame"
-image: qcQIhdvUGWM
+image: /frame/waiting-for-santa.html
 orientation: landscape
-type: youtube
+type: html
 ---
